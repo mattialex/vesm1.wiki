@@ -6,5 +6,7 @@
 ***
 
 **verkferill** þetta var allt gert i tinker cad og siðan klárað i 3d prentara
+***
+
 ![Mynd1](https://github.com/mattialex/vesm1/mynd1_hulstur.png)
 ![Mynd2](https://github.com/mattialex/vesm1/mynd2_hulstur.png) 
