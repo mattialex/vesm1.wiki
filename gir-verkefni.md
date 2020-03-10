@@ -17,17 +17,17 @@ her var ég að gera gir hönnun með 269 vex motor(0,97nm) og er með 4 gira, 2
 lenti i þvi að eg gat ekki fest motorinn almennilega á staðnum sem eg þurfti þa hann er sma á ská en virkar enþa eins og venjulega og var ekki með nog og storar skuffur til að gera þetta eins stort og þetta átti að vera 
 
 # Myndir af verkefni mðe sma lysingu
-![MYND 1](mynd1.jpg)
+![MYND 1](https://github.com/mattialex/vesm1/blob/master/mynd1.jpg)
 her sjest að motorinn er smá a ská 
 
 ***
 
-![MYND 2](https://github.com/mattialex/vesm1/blob/master/mynd1.jpg)
+![MYND 2](https://github.com/mattialex/vesm1/blob/master/mynd2.jpg)
 her sjest hvernig allt fer saman og giranir renna
 
 ***
 
-![MYND 3](mynd3.jpg)
+![MYND 3](https://github.com/mattialex/vesm1/blob/master/mynd3.jpg)
 her sjest hvernig allt rafmagnið er allt tengt og hvar takkinn er 
 
 ***
