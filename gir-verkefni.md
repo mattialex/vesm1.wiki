@@ -31,3 +31,6 @@ her sjest hvernig allt fer saman og giranir renna
 her sjest hvernig allt rafmagnið er allt tengt og hvar takkinn er 
 
 ***
+
+# Utreikningar
+(6.5/1.4)2 = 1/21 það er 21 snunigar ur motor verða 1 snuningar ut, sem verður 21 föld togkraftur 
