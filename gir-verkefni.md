@@ -22,7 +22,7 @@ her sjest að motorinn er smá a ská
 
 ***
 
-![MYND 2](mynd2.jpg)
+![MYND 2](https://github.com/mattialex/vesm1/blob/master/mynd1.jpg)
 her sjest hvernig allt fer saman og giranir renna
 
 ***
